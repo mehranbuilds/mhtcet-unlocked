@@ -1,0 +1,63 @@
+/* MHTCET Unlocked 2027 - Custom Stylesheet */
+
+:root {
+  --color-teal: #2EC4D6;
+  --color-orange: #F26B21;
+  --color-slate: #1F2A3C;
+  --color-white: #FFFFFF;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  background-color: #1F2A3C;
+  color: #FFFFFF;
+  overflow-x: hidden;
+}
+
+/* Offset anchor targets for sticky navbar */
+section[id],
+div[id="top"] {
+  scroll-margin-top: 84px;
+}
+
+/* Light scroll-reveal animation (only active when JS adds .js-enabled) */
+.js-enabled .reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.45s ease-out, transform 0.45s ease-out;
+}
+
+.js-enabled .reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .js-enabled .reveal-on-scroll {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Prevent body scroll when mobile drawer or modal is open */
+body.scroll-locked {
+  overflow: hidden;
+}
