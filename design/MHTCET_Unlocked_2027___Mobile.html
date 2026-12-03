@@ -1,0 +1,528 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MHTCET Unlocked 2027 — Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'surface': '#1F2A3C',
+            'surface-low': '#182130',
+            'surface-card': '#263143',
+            'surface-elevated': '#2D3A4F',
+            'on-surface': '#ECF1FF',
+            'on-surface-variant': '#A0ACC2',
+            'outline': '#3C475A',
+            'teal': '#2EC4D6',
+            'teal-dark': '#00363C',
+            'on-teal': '#001F24',
+            'orange': '#F26B21',
+            'orange-hover': '#CB5000',
+            'on-orange': '#111C2D',
+            'error-bg': '#410002',
+            'error-ink': '#FFB4AB',
+          },
+          borderRadius: {
+            'sm': '6px',
+            'DEFAULT': '10px',
+            'md': '10px',
+            'lg': '14px',
+            'xl': '18px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '14px',
+            'gutter-lg': '20px',
+            'gutter-xl': '28px',
+            'section': '44px',
+            'page-margin': '16px',
+          },
+          fontFamily: {
+            'headline': ['"Wix Madefor Display"', 'sans-serif'],
+            'body': ['"Instrument Sans"', 'sans-serif'],
+            'label': ['"Instrument Sans"', 'sans-serif'],
+            'mono': ['"Red Hat Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-xl-mobile': ['34px', { lineHeight: '40px', letterSpacing: '-0.75px', fontWeight: '800' }],
+            'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.35px', fontWeight: '700' }],
+            'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+            'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+            'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.15px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+            'mono-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.4px', fontWeight: '700' }],
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;700&amp;family=Wix+Madefor+Display:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-teal selection:text-on-teal">
+  <div class="min-h-screen flex flex-col bg-surface">
+
+    <!-- Sticky Mobile Navbar -->
+    <header class="sticky top-0 z-50 border-b border-outline bg-surface-low">
+      <div class="px-page-margin py-3 flex items-center justify-between gap-gutter-sm">
+        <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal rounded-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCKuqH98C1S81WbRwjxieCnyWuQvsmBE5Iz3KjZbrb8oSo5VQZ_e4-HgQUeGg7vifFKikn_y3qbMrBKo6pjIIXPQ5FkCWAqR6AaYTWAxnhcAKImz8n9rat9kjdp0sfjjWLgsUwiWZj_NzFCWk0TUdnY1fCkdA8leffJRIFYR7AS-5HL4X0IJXBl1qLQomxti_sIbMx62pFtMotWjP9KaeC-9Q0xQ4LCzuElEdAD3hnf_dbCZmvwB-L6jAan8Ju-EOcs4Hr8NVE" alt="MHTCET Unlocked emblem" class="w-9 h-9 rounded-md object-cover border border-outline shrink-0" data-stitch-original-src="88c1b8f37fa1fb54===../../images/mhtcet_unlocked_target_logo.jpg">
+          <span class="flex flex-col">
+            <span class="font-headline text-title-md text-on-surface leading-none" data-design-text-token="title-md">MHTCET <span class="text-orange">Unlocked</span></span>
+            <span class="font-label text-label-sm text-teal" data-design-text-token="label-sm">Target 2027</span>
+          </span>
+        </a>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#resources" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-md bg-orange text-on-orange px-3.5 py-2 font-label text-label-sm transition-colors hover:bg-orange-hover">
+            <span data-design-text-token="label-sm">Start Prep</span>
+          </a>
+
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface-card text-on-surface border border-outline transition-colors hover:bg-surface-elevated">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <div id="mobile-nav-drawer" class="hidden border-t border-outline bg-surface-low px-page-margin py-gutter-md">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-1">
+          <a href="#about" class="mobile-nav-link py-2.5 font-label text-label-lg text-on-surface-variant hover:text-teal" data-design-text-token="label-lg">About</a>
+          <a href="#resources" class="mobile-nav-link py-2.5 font-label text-label-lg text-on-surface-variant hover:text-teal" data-design-text-token="label-lg">Resources</a>
+          <a href="#counselling" class="mobile-nav-link py-2.5 font-label text-label-lg text-on-surface-variant hover:text-teal" data-design-text-token="label-lg">Counselling</a>
+          <a href="#blog" class="mobile-nav-link py-2.5 font-label text-label-lg text-on-surface-variant hover:text-teal" data-design-text-token="label-lg">Blog</a>
+          <a href="#contact" class="mobile-nav-link py-2.5 font-label text-label-lg text-on-surface-variant hover:text-teal" data-design-text-token="label-lg">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Mobile Hero -->
+      <section class="border-b border-outline bg-surface px-page-margin py-gutter-xl">
+        <div class="flex flex-col gap-gutter-lg">
+          <div class="flex flex-col items-start gap-gutter-md">
+            <span class="inline-flex items-center rounded-sm bg-teal-dark text-teal px-3 py-1 font-label text-label-sm uppercase" data-design-text-token="label-sm">
+              Maharashtra HSC &amp; MHT-CET 2027
+            </span>
+
+            <h1 class="font-headline text-display-xl-mobile text-on-surface text-balance" data-design-text-token="display-xl-mobile">
+              MHTCET <span class="text-orange">Unlocked</span>
+            </h1>
+
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Structured 12th Boards, MHT-CET 2027 strategy, and CAP counselling for Maharashtra students.
+            </p>
+          </div>
+
+          <!-- Brand Logo Showcase -->
+          <div class="rounded-xl bg-surface-low border border-outline p-gutter-md flex flex-col items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCKuqH98C1S81WbRwjxieCnyWuQvsmBE5Iz3KjZbrb8oSo5VQZ_e4-HgQUeGg7vifFKikn_y3qbMrBKo6pjIIXPQ5FkCWAqR6AaYTWAxnhcAKImz8n9rat9kjdp0sfjjWLgsUwiWZj_NzFCWk0TUdnY1fCkdA8leffJRIFYR7AS-5HL4X0IJXBl1qLQomxti_sIbMx62pFtMotWjP9KaeC-9Q0xQ4LCzuElEdAD3hnf_dbCZmvwB-L6jAan8Ju-EOcs4Hr8NVE" alt="MHTCET Unlocked official logo with target background" class="w-56 h-56 object-contain rounded-lg" data-stitch-original-src="88c1b8f37fa1fb54===../../images/mhtcet_unlocked_target_logo.jpg">
+            <div class="w-full pt-gutter-sm border-t border-outline flex items-center justify-between">
+              <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">State Board + CET</span>
+              <span class="font-label text-label-sm text-teal" data-design-text-token="label-sm">2027 Edition</span>
+            </div>
+          </div>
+
+          <!-- Mobile Countdown -->
+          <div class="rounded-lg bg-surface-low border border-outline p-gutter-md flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-[18px] text-teal" aria-hidden="true">timer</span>
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">MHT-CET 2027</span>
+              </div>
+              <span class="font-label text-label-sm text-teal" data-design-text-token="label-sm">15 Apr 2027</span>
+            </div>
+
+            <div class="grid grid-cols-4 gap-2" aria-live="polite">
+              <div class="rounded-md bg-surface-card border border-outline py-2.5 px-1 text-center flex flex-col gap-0.5">
+                <span id="cd-days" class="font-mono text-mono-md text-teal tabular-nums" data-design-text-token="mono-md">132</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Days</span>
+              </div>
+              <div class="rounded-md bg-surface-card border border-outline py-2.5 px-1 text-center flex flex-col gap-0.5">
+                <span id="cd-hours" class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">16</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Hrs</span>
+              </div>
+              <div class="rounded-md bg-surface-card border border-outline py-2.5 px-1 text-center flex flex-col gap-0.5">
+                <span id="cd-mins" class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">21</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Mins</span>
+              </div>
+              <div class="rounded-md bg-surface-card border border-outline py-2.5 px-1 text-center flex flex-col gap-0.5">
+                <span id="cd-secs" class="font-mono text-mono-md text-orange tabular-nums" data-design-text-token="mono-md">09</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Secs</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Full-width Thumb-Friendly CTAs -->
+          <div class="flex flex-col gap-gutter-sm">
+            <a href="#resources" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-2 rounded-md bg-orange text-on-orange px-6 py-3.5 font-label text-label-lg transition-colors hover:bg-orange-hover">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">rocket_launch</span>
+              <span data-design-text-token="label-lg">Explore Study Resources</span>
+            </a>
+
+            <a href="#counselling" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-2 rounded-md bg-surface-card text-teal border border-teal px-6 py-3.5 font-label text-label-lg transition-colors hover:bg-surface-elevated">
+              <span data-design-text-token="label-lg">Admission Counselling</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="px-page-margin py-section border-b border-outline bg-surface-low">
+        <div class="flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-1.5">
+            <span class="font-label text-label-sm text-teal uppercase" data-design-text-token="label-sm">About the Platform</span>
+            <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">
+              Clarity Over Coaching Noise.
+            </h2>
+          </div>
+
+          <p class="font-body text-body-lg text-on-surface text-pretty" data-design-text-token="body-lg">
+            Balancing 12th HSC Boards and MHT-CET takes a practical plan, not endless scattered PDFs. MHTCET Unlocked 2027 gives Maharashtra PCM and PCB students one clear system from syllabus start to college admission.
+          </p>
+
+          <div class="flex flex-col gap-gutter-md">
+            <article class="rounded-lg bg-surface-card border border-outline p-gutter-md flex flex-col gap-1.5">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-teal" aria-hidden="true">menu_book</span>
+                <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">HSC Textbook First</h3>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Every concept starts with the Maharashtra State Board textbook so Board answers and CET MCQs reinforce each other.
+              </p>
+            </article>
+
+            <article class="rounded-lg bg-surface-card border border-outline p-gutter-md flex flex-col gap-1.5">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-orange" aria-hidden="true">route</span>
+                <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">End-to-End Guidance</h3>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                From daily chapter scheduling in Class 12 to CAP option-form strategy after results, every stage is covered.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Resources Section -->
+      <section id="resources" class="px-page-margin py-section border-b border-outline bg-surface">
+        <div class="flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-1.5">
+            <span class="font-label text-label-sm text-teal uppercase" data-design-text-token="label-sm">Resources</span>
+            <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">
+              Focused Prep Tracks
+            </h2>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <article data-component-id="card-featured" data-component-type="card" data-component-variant="featured" class="rounded-lg bg-surface-card border border-teal/60 p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-teal-dark text-teal">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">target</span>
+                </span>
+                <span class="font-label text-label-sm text-teal uppercase" data-design-text-token="label-sm">Core Track</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">MHT-CET Strategy</h3>
+                <p class="font-body text-body-sm text-teal" data-design-text-token="body-sm">80% Class 12 + 20% Class 11 Weightage</p>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Chapter-by-chapter priority lists, 90-minute paper-attempting order for PCM and PCB, and mock test analysis templates.
+              </p>
+              <a href="#contact" class="w-full inline-flex items-center justify-center gap-2 rounded-md bg-orange text-on-orange px-5 py-3 font-label text-label-lg transition-colors hover:bg-orange-hover">
+                <span data-design-text-token="label-lg">Get CET Strategy</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-surface-card border border-outline p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[22px] text-teal" aria-hidden="true">edit_note</span>
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">12th Boards Strategy</h3>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                HSC paper presentation rules, high-scoring derivation checklists, and practical exam prep so you clear eligibility criteria comfortably.
+              </p>
+              <a href="#contact" class="inline-flex items-center gap-2 font-label text-label-lg text-teal hover:text-orange">
+                <span data-design-text-token="label-lg">View Boards Plan</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-surface-card border border-outline p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[22px] text-orange" aria-hidden="true">folder_zip</span>
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Study Material</h3>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Organized chapter-wise formula sheets, recent MHT-CET shift PYQs, and concise HSC revision notes.
+              </p>
+              <a href="#contact" class="inline-flex items-center gap-2 font-label text-label-lg text-teal hover:text-orange">
+                <span data-design-text-token="label-lg">Access Study Vault</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Admission Counselling Program -->
+      <section id="counselling" class="px-page-margin py-section border-b border-outline bg-surface-low">
+        <div class="rounded-xl bg-surface-card border border-outline border-l-4 border-l-teal p-gutter-lg flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-teal uppercase" data-design-text-token="label-sm">CAP Rounds 1, 2 &amp; 3</span>
+            <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">
+              Admission Counselling Program
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Make confident Maharashtra engineering and pharmacy seat choices with structured CAP option-form guidance and document checks.
+            </p>
+          </div>
+
+          <ul class="flex flex-col gap-2">
+            <li class="flex items-center gap-2 font-body text-body-md text-on-surface">
+              <span class="material-symbols-outlined text-[18px] text-teal" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md">Custom Preference List</span>
+            </li>
+            <li class="flex items-center gap-2 font-body text-body-md text-on-surface">
+              <span class="material-symbols-outlined text-[18px] text-teal" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md">TFWS &amp; EWS Guidance</span>
+            </li>
+            <li class="flex items-center gap-2 font-body text-body-md text-on-surface">
+              <span class="material-symbols-outlined text-[18px] text-teal" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md">Document Verification</span>
+            </li>
+            <li class="flex items-center gap-2 font-body text-body-md text-on-surface">
+              <span class="material-symbols-outlined text-[18px] text-teal" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md">Spot &amp; ILS Round Alerts</span>
+            </li>
+          </ul>
+
+          <a href="#contact" class="w-full inline-flex items-center justify-center rounded-md bg-orange text-on-orange px-6 py-3.5 font-label text-label-lg transition-colors hover:bg-orange-hover">
+            <span data-design-text-token="label-lg">Join Counselling Program</span>
+          </a>
+
+          <div class="rounded-lg bg-surface-low border border-outline p-gutter-md flex flex-col gap-1">
+            <span class="font-label text-label-sm text-teal uppercase" data-design-text-token="label-sm">Target Institutes</span>
+            <p class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">COEP • VJTI • PICT • SPIT • ICT Mumbai</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog Preview (2 Cards) -->
+      <section id="blog" class="px-page-margin py-section border-b border-outline bg-surface">
+        <div class="flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-1.5">
+            <span class="font-label text-label-sm text-teal uppercase" data-design-text-token="label-sm">Editorial</span>
+            <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">
+              Latest Study Guides
+            </h2>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <a href="#contact" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-lg bg-surface-card border border-outline overflow-hidden flex flex-col">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3bi4-ozQ21FBcvO3gJ3fk70aQirEBHKt3kaxoCTa48Op3XtctFbOcHs8UqobTRuu5f6Zdy266nLog53q7ew0RqS5lMqBJEglXxStLkyBHfEusxP1J0M9hVXcqbflrn1v81ch5GEEMQpoZ8XvdAHB-HoGmgic-zP1y2oZJouL_aQVjbkGSdPKkWLQX_SAkwA22mVr2LImC6v7eRyv7xPg_GtR2LrokkfHd9CWPgNrJpuxIaSwNu4E07bFbtMHSfLWF" alt="Target bullseye and study blocks representing MHT-CET 2027 high-weightage strategy" class="w-full h-44 object-cover border-b border-outline" data-stitch-original-src="8a5caa09faab7493===../../images/blog_cet_strategy_slate.jpg">
+              <div class="p-gutter-md flex flex-col gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="rounded-sm bg-teal-dark text-teal px-2.5 py-0.5 font-label text-label-sm" data-design-text-token="label-sm">MHT-CET</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">6 min read</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">
+                  High-Weightage Chapters for MHT-CET 2027 (PCM)
+                </h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Prioritize Vectors, Integration, Thermodynamics, and Electrostatics first.
+                </p>
+                <span class="inline-flex items-center gap-1.5 font-label text-label-lg text-teal pt-1" data-design-text-token="label-lg">
+                  Read Guide
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+
+            <a href="#contact" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-lg bg-surface-card border border-outline overflow-hidden flex flex-col">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZY3cUUbX-UMyCYmI8_qLpRPBS4xrMe83OL1xDnYHMPK9l4-juicLQrLCpYDOUlZCGIZFdHIRLODzw3_6mejZkn_P-fRyO2ji882XqRVptqpA1ppD9Apa0x8cgNRZi5_4iO4f2XXj02627TfItZtZiNk8Ph97FAnZ5EL7WdB2ArvDcT2vFZcwbkZuftxn2zspQBaOaYcElumYYtNY0Fw0L9LlIkvK2gb8RfT-8Aiq9RPQod5QvdUTGKG6Icf0mO_jFLFW3" alt="Balanced geometric scales holding a textbook and exam sheet for HSC Boards and CET prep" class="w-full h-44 object-cover border-b border-outline" data-stitch-original-src="94bb6935ec092330===../../images/blog_boards_balance_slate.jpg">
+              <div class="p-gutter-md flex flex-col gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="rounded-sm bg-orange text-on-orange px-2.5 py-0.5 font-label text-label-sm" data-design-text-token="label-sm">12th Boards</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">5 min read</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">
+                  Balancing HSC 12th Boards &amp; MHT-CET Daily
+                </h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  A realistic after-college timetable pairing Board derivations with MCQ sprints.
+                </p>
+                <span class="inline-flex items-center gap-1.5 font-label text-label-lg text-teal pt-1" data-design-text-token="label-lg">
+                  Read Guide
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Social Links -->
+      <section aria-label="Social media channels" class="px-page-margin py-section border-b border-outline bg-surface-low">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-teal uppercase" data-design-text-token="label-sm">Community</span>
+            <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">
+              Follow Daily Updates
+            </h2>
+          </div>
+
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-surface-card border border-outline p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-error-bg text-error-ink shrink-0">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">play_circle</span>
+              </span>
+              <div class="flex flex-col">
+                <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">YouTube</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">@MHTCETUnlocked</p>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-[20px] text-teal shrink-0" aria-hidden="true">open_in_new</span>
+          </a>
+
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-surface-card border border-outline p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-teal-dark text-teal shrink-0">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">photo_camera</span>
+              </span>
+              <div class="flex flex-col">
+                <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Instagram</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">@mhtcet.unlocked</p>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-[20px] text-teal shrink-0" aria-hidden="true">open_in_new</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="px-page-margin py-section bg-surface">
+        <div class="flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-1.5">
+            <span class="font-label text-label-sm text-teal uppercase" data-design-text-token="label-sm">Contact</span>
+            <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">
+              Questions About 2027 Prep?
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Write to us about Boards strategy, study material, or Admission Counselling.
+            </p>
+          </div>
+
+          <form id="contact-form" class="rounded-lg bg-surface-card border border-outline p-gutter-md flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Student Name</span>
+              <input type="text" required placeholder="e.g., Aarav Deshmukh" class="w-full rounded-md bg-surface-low border border-outline text-on-surface placeholder:text-on-surface-variant px-3.5 py-3 font-body text-body-md focus:border-teal focus:ring-1 focus:ring-teal">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Email Address</span>
+              <input type="email" required placeholder="aarav@student.in" inputmode="email" class="w-full rounded-md bg-surface-low border border-outline text-on-surface placeholder:text-on-surface-variant px-3.5 py-3 font-body text-body-md focus:border-teal focus:ring-1 focus:ring-teal">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Stream &amp; Message</span>
+              <textarea rows="3" required placeholder="Share your stream (PCM / PCB) and question..." class="w-full rounded-md bg-surface-low border border-outline text-on-surface placeholder:text-on-surface-variant px-3.5 py-3 font-body text-body-md focus:border-teal focus:ring-1 focus:ring-teal"></textarea>
+            </label>
+
+            <button type="submit" class="w-full inline-flex items-center justify-center rounded-md bg-orange text-on-orange px-6 py-3.5 font-label text-label-lg transition-colors hover:bg-orange-hover">
+              <span data-design-text-token="label-lg">Send Message</span>
+            </button>
+            <p id="contact-status" class="hidden font-label text-label-lg text-teal" role="status" data-design-text-token="label-lg">
+              Message received! We will get back to you soon.
+            </p>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer class="bg-surface-low border-t border-outline px-page-margin py-gutter-xl">
+      <div class="flex flex-col gap-gutter-md">
+        <span class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">MHTCET <span class="text-orange">Unlocked</span> 2027</span>
+        <div class="flex flex-wrap gap-gutter-md">
+          <a href="#about" class="font-label text-label-lg text-on-surface-variant hover:text-teal" data-design-text-token="label-lg">About</a>
+          <a href="#resources" class="font-label text-label-lg text-on-surface-variant hover:text-teal" data-design-text-token="label-lg">Resources</a>
+          <a href="#counselling" class="font-label text-label-lg text-on-surface-variant hover:text-teal" data-design-text-token="label-lg">Counselling</a>
+          <a href="#blog" class="font-label text-label-lg text-on-surface-variant hover:text-teal" data-design-text-token="label-lg">Blog</a>
+        </div>
+        <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">© 2027 MHTCET Unlocked. Built for Maharashtra students.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          var isHidden = drawer.classList.contains('hidden');
+          drawer.classList.toggle('hidden');
+          toggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+        var links = drawer.querySelectorAll('.mobile-nav-link');
+        links.forEach(function (link) {
+          link.addEventListener('click', function () {
+            drawer.classList.add('hidden');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      var targetDate = new Date('2027-04-15T09:00:00+05:30').getTime();
+      var daysEl = document.getElementById('cd-days');
+      var hoursEl = document.getElementById('cd-hours');
+      var minsEl = document.getElementById('cd-mins');
+      var secsEl = document.getElementById('cd-secs');
+
+      function pad(n) {
+        return n < 10 ? '0' + n : String(n);
+      }
+
+      function updateCountdown() {
+        var now = Date.now();
+        var diff = Math.max(0, targetDate - now);
+        var d = Math.floor(diff / (1000 * 60 * 60 * 24));
+        var h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        var m = Math.floor((diff / (1000 * 60)) % 60);
+        var s = Math.floor((diff / 1000) % 60);
+        if (daysEl) daysEl.textContent = String(d);
+        if (hoursEl) hoursEl.textContent = pad(h);
+        if (minsEl) minsEl.textContent = pad(m);
+        if (secsEl) secsEl.textContent = pad(s);
+      }
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      var form = document.getElementById('contact-form');
+      var status = document.getElementById('contact-status');
+      if (form && status) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          status.classList.remove('hidden');
+          form.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
